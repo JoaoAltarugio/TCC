@@ -1,0 +1,16 @@
+numpy
+pandas
+scipy
+scikit-learn
+tensorflow
+yfinance
+matplotlib
+# para rodar os notebooks pelo rodar.py
+nbformat
+nbclient
+ipykernel
+# apenas para o Apêndice B (notícias)
+google-cloud-bigquery
+db-dtypes
+transformers
+torch
